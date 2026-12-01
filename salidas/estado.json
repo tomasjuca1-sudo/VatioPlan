@@ -1,32 +1,32 @@
 {
   "fuente": "REAL",
-  "ultimo_dato": "2026-11-26 23:00",
+  "ultimo_dato": "2026-11-27 23:00",
   "fechas_planeadas": [
-    "2026-11-29",
-    "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03"
   ],
   "metricas_modelo": {
-    "periodo_prueba": "2026-08-29 a 2026-11-26",
-    "horas_entrenamiento": 31896,
+    "periodo_prueba": "2026-08-30 a 2026-11-27",
+    "horas_entrenamiento": 31920,
     "horas_prueba": 2160,
-    "mae_modelo": 175.7939110392219,
-    "mae_base": 151.85162685185185,
-    "mape_modelo": 33.86909084278895,
-    "mape_base": 26.066894212610997,
-    "acierto_horas_baratas_modelo": 0.7430555555555556,
-    "acierto_horas_baratas_base": 0.75,
-    "mejora_mae_pct": -15.766893436530927
+    "mae_modelo": 178.9245427208343,
+    "mae_base": 151.66006000000002,
+    "mape_modelo": 34.23505276218193,
+    "mape_base": 26.090167428841372,
+    "acierto_horas_baratas_modelo": 0.7416666666666667,
+    "acierto_horas_baratas_base": 0.7513888888888889,
+    "mejora_mae_pct": -17.977365115663456
   },
   "perfiles": {
     "fabrica": {
       "usuario": "Cementos Argos, planta Rioclaro (caso de referencia)",
-      "ahorro_real_backtest_pct": 13.8,
+      "ahorro_real_backtest_pct": 14.1,
       "reglas": "todas cumplen"
     },
     "flota": {
       "usuario": "Patio eléctrico Fontibón I (Refugio), SITP Bogotá (caso de referencia)",
-      "ahorro_real_backtest_pct": 25.8,
+      "ahorro_real_backtest_pct": 26.4,
       "reglas": "todas cumplen"
     }
   }

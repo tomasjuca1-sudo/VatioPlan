@@ -5,19 +5,19 @@
   "plan_de_referencia": "Operación actual",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-11-29 desde las 00:00",
-    "2026-11-30 desde las 00:00",
-    "2026-12-01 desde las 00:00"
+    "2026-12-01 desde las 00:00",
+    "2026-12-02 desde las 00:00",
+    "2026-12-03 desde las 00:00"
   ],
-  "costo_referencia_cop": 187856477,
-  "costo_vatioplan_cop": 150104267,
-  "ahorro_cop": 37752210,
-  "ahorro_pct": 20.1,
+  "costo_referencia_cop": 215541089,
+  "costo_vatioplan_cop": 177743543,
+  "ahorro_cop": 37797546,
+  "ahorro_pct": 17.5,
   "horario_recomendado_primera_ventana": {
     "Molino de crudo": "00:00 a 19:00",
     "Molino de cemento 1": "00:00 a 16:00",
     "Molino de cemento 2": "00:00 a 16:00",
-    "Molino de carbón": "00:00 a 10:00, 16:00 a 19:00",
+    "Molino de carbón": "00:00 a 10:00, 21:00 a 00:00",
     "Trituradora de caliza": "10:00 a 16:00"
   },
   "horas_mas_caras": [
@@ -32,13 +32,13 @@
     "02:00",
     "09:00"
   ],
-  "precio_max": 1372,
-  "precio_min": 258,
-  "precio_promedio": 514,
-  "mae_modelo": 176,
+  "precio_max": 1380,
+  "precio_min": 257,
+  "precio_promedio": 528,
+  "mae_modelo": 179,
   "acierto_horas_baratas": 0.74,
-  "ahorro_real_backtest_pct": 13.8,
-  "ahorro_maximo_backtest_pct": 13.9,
+  "ahorro_real_backtest_pct": 14.1,
+  "ahorro_maximo_backtest_pct": 14.1,
   "dias_backtest": 90,
   "exposicion_bolsa": 0.5,
   "limite_potencia_kw": 21000,
@@ -47,38 +47,38 @@
   "comparacion_modelos": [
     {
       "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
-      "MAE (COP/kWh)": 175.8,
-      "MAPE (%)": 33.9,
-      "Horas baratas acertadas (%)": 74.3,
-      "Ahorro real en backtest (%)": 13.8
+      "MAE (COP/kWh)": 178.9,
+      "MAPE (%)": 34.2,
+      "Horas baratas acertadas (%)": 74.2,
+      "Ahorro real en backtest (%)": 14.1
     },
     {
       "Candidato": "Promedio 4 semanas",
-      "MAE (COP/kWh)": 175.1,
-      "MAPE (%)": 33.7,
+      "MAE (COP/kWh)": 178.3,
+      "MAPE (%)": 34.0,
       "Horas baratas acertadas (%)": 74.0,
-      "Ahorro real en backtest (%)": 13.8
+      "Ahorro real en backtest (%)": 14.0
     },
     {
       "Candidato": "Ingenuo (hace 7 días)",
-      "MAE (COP/kWh)": 151.9,
+      "MAE (COP/kWh)": 151.7,
       "MAPE (%)": 26.1,
-      "Horas baratas acertadas (%)": 75.0,
-      "Ahorro real en backtest (%)": 13.6
+      "Horas baratas acertadas (%)": 75.1,
+      "Ahorro real en backtest (%)": 13.8
     },
     {
       "Candidato": "GB precio absoluto, todas las variables (versión original)",
-      "MAE (COP/kWh)": 269.8,
-      "MAPE (%)": 54.9,
-      "Horas baratas acertadas (%)": 65.0,
-      "Ahorro real en backtest (%)": 12.2
+      "MAE (COP/kWh)": 246.4,
+      "MAPE (%)": 49.7,
+      "Horas baratas acertadas (%)": 65.6,
+      "Ahorro real en backtest (%)": 13.4
     },
     {
       "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
-      "MAE (COP/kWh)": 178.7,
-      "MAPE (%)": 33.4,
-      "Horas baratas acertadas (%)": 66.0,
-      "Ahorro real en backtest (%)": 12.2
+      "MAE (COP/kWh)": 174.9,
+      "MAPE (%)": 32.5,
+      "Horas baratas acertadas (%)": 67.5,
+      "Ahorro real en backtest (%)": 12.4
     }
   ],
   "proveedor_ia": "plantilla (sin API key)"
