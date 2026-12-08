@@ -1,22 +1,22 @@
 {
   "fuente": "REAL",
-  "ultimo_dato": "2026-12-02 23:00",
+  "ultimo_dato": "2026-12-04 23:00",
   "fechas_planeadas": [
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
   ],
   "metricas_modelo": {
-    "periodo_prueba": "2026-09-04 a 2026-12-02",
-    "horas_entrenamiento": 32040,
+    "periodo_prueba": "2026-09-06 a 2026-12-04",
+    "horas_entrenamiento": 32088,
     "horas_prueba": 2160,
-    "mae_modelo": 197.97056722071804,
-    "mae_base": 162.87822500000001,
-    "mape_modelo": 36.367464116957834,
-    "mape_base": 27.296972400499826,
-    "acierto_horas_baratas_modelo": 0.7472222222222222,
-    "acierto_horas_baratas_base": 0.75,
-    "mejora_mae_pct": -21.545140377553864
+    "mae_modelo": 209.88494315935293,
+    "mae_base": 168.33961925925928,
+    "mape_modelo": 37.291451169642386,
+    "mape_base": 27.658540669351883,
+    "acierto_horas_baratas_modelo": 0.7375,
+    "acierto_horas_baratas_base": 0.7513888888888889,
+    "mejora_mae_pct": -24.679468851661014
   },
   "perfiles": {
     "fabrica": {
@@ -26,7 +26,7 @@
     },
     "flota": {
       "usuario": "Patio eléctrico Fontibón I (Refugio), SITP Bogotá (caso de referencia)",
-      "ahorro_real_backtest_pct": 28.5,
+      "ahorro_real_backtest_pct": 28.2,
       "reglas": "todas cumplen"
     }
   }

@@ -5,14 +5,14 @@
   "plan_de_referencia": "Carga inmediata",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-06 desde las 12:00",
-    "2026-12-07 desde las 12:00",
-    "2026-12-08 desde las 12:00"
+    "2026-12-08 desde las 12:00",
+    "2026-12-09 desde las 12:00",
+    "2026-12-10 desde las 12:00"
   ],
-  "costo_referencia_cop": 24433602,
-  "costo_vatioplan_cop": 15829420,
-  "ahorro_cop": 8604182,
-  "ahorro_pct": 35.2,
+  "costo_referencia_cop": 26949565,
+  "costo_vatioplan_cop": 20065777,
+  "ahorro_cop": 6883788,
+  "ahorro_pct": 25.5,
   "horario_recomendado_primera_ventana": {
     "Padrón, turno A": "00:00 a 04:00",
     "Padrón, turno B": "00:00 a 04:00",
@@ -31,13 +31,13 @@
     "02:00",
     "09:00"
   ],
-  "precio_max": 1405,
-  "precio_min": 323,
-  "precio_promedio": 613,
-  "mae_modelo": 198,
-  "acierto_horas_baratas": 0.75,
-  "ahorro_real_backtest_pct": 28.5,
-  "ahorro_maximo_backtest_pct": 29.5,
+  "precio_max": 1478,
+  "precio_min": 334,
+  "precio_promedio": 672,
+  "mae_modelo": 210,
+  "acierto_horas_baratas": 0.74,
+  "ahorro_real_backtest_pct": 28.2,
+  "ahorro_maximo_backtest_pct": 29.2,
   "dias_backtest": 89,
   "exposicion_bolsa": 0.5,
   "limite_potencia_kw": 8400,
@@ -45,39 +45,39 @@
   "supuestos": "La capacidad de batería de los buses del patio no es pública. Se usan las de los modelos BYD de tamaño equivalente: K9 para padrón y K7 para busetón. La Alcaldía informa un control de potencia de 150 kW, pero no dice si es por punto. El límite del patio (8.400 kW = 56 puntos × 150 kW) supone 150 kW por punto doble, compartidos por dos buses (75 kW por bus), por analogía con el patio Fontibón III de Enel X. Los 56 puntos dobles dan 112 conexiones para 120 buses: el modelo supone que los 8 buses restantes rotan de conector durante la noche. Se modela un día hábil (operación de 4:00 a 23:00). Las horas de llegada y salida en dos turnos, la carga al llegar de 25 a 30 % y la exposición a bolsa de 50 % son supuestos ajustables.",
   "comparacion_modelos": [
     {
-      "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
-      "MAE (COP/kWh)": 198.0,
-      "MAPE (%)": 36.4,
-      "Horas baratas acertadas (%)": 74.7,
-      "Ahorro real en backtest (%)": 28.5
+      "Candidato": "Promedio 4 semanas",
+      "MAE (COP/kWh)": 209.4,
+      "MAPE (%)": 37.1,
+      "Horas baratas acertadas (%)": 74.2,
+      "Ahorro real en backtest (%)": 28.2
     },
     {
-      "Candidato": "Promedio 4 semanas",
-      "MAE (COP/kWh)": 197.2,
-      "MAPE (%)": 36.1,
-      "Horas baratas acertadas (%)": 74.0,
-      "Ahorro real en backtest (%)": 28.4
+      "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
+      "MAE (COP/kWh)": 209.9,
+      "MAPE (%)": 37.3,
+      "Horas baratas acertadas (%)": 73.8,
+      "Ahorro real en backtest (%)": 28.2
     },
     {
       "Candidato": "Ingenuo (hace 7 días)",
-      "MAE (COP/kWh)": 162.9,
-      "MAPE (%)": 27.3,
-      "Horas baratas acertadas (%)": 75.0,
-      "Ahorro real en backtest (%)": 27.3
+      "MAE (COP/kWh)": 168.3,
+      "MAPE (%)": 27.7,
+      "Horas baratas acertadas (%)": 75.1,
+      "Ahorro real en backtest (%)": 27.1
     },
     {
       "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
-      "MAE (COP/kWh)": 186.6,
-      "MAPE (%)": 34.2,
-      "Horas baratas acertadas (%)": 66.5,
-      "Ahorro real en backtest (%)": 27.0
+      "MAE (COP/kWh)": 191.2,
+      "MAPE (%)": 34.3,
+      "Horas baratas acertadas (%)": 66.1,
+      "Ahorro real en backtest (%)": 26.6
     },
     {
       "Candidato": "GB precio absoluto, todas las variables (versión original)",
-      "MAE (COP/kWh)": 248.9,
-      "MAPE (%)": 48.8,
-      "Horas baratas acertadas (%)": 68.6,
-      "Ahorro real en backtest (%)": 26.2
+      "MAE (COP/kWh)": 259.7,
+      "MAPE (%)": 50.9,
+      "Horas baratas acertadas (%)": 66.2,
+      "Ahorro real en backtest (%)": 25.8
     }
   ],
   "proveedor_ia": "plantilla (sin API key)"
