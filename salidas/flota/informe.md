@@ -1,4 +1,4 @@
-### ⚡ Ahorro esperado: $10,025,403 COP (32.9%) en 3 días frente a carga inmediata
+### ⚡ Ahorro esperado: $9,959,063 COP (32.6%) en 3 días frente a carga inmediata
 
 **Patio eléctrico Fontibón I (Refugio), SITP Bogotá (caso de referencia)**. Horario recomendado de carga (primera ventana):
 - **Padrón, turno A**: 00:00 a 04:00

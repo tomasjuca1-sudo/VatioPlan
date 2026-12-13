@@ -2,21 +2,21 @@
   "fuente": "REAL",
   "ultimo_dato": "2026-12-09 23:00",
   "fechas_planeadas": [
-    "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "metricas_modelo": {
     "periodo_prueba": "2026-09-11 a 2026-12-09",
     "horas_entrenamiento": 32208,
     "horas_prueba": 2160,
-    "mae_modelo": 214.93455010658695,
-    "mae_base": 166.6630407407407,
-    "mape_modelo": 36.423979169516436,
-    "mape_base": 26.05550605050608,
+    "mae_modelo": 214.93278899547582,
+    "mae_base": 166.66163185185184,
+    "mape_modelo": 36.42388474972696,
+    "mape_base": 26.055417464528553,
     "acierto_horas_baratas_modelo": 0.7527777777777778,
     "acierto_horas_baratas_base": 0.75,
-    "mejora_mae_pct": -28.96353573731858
+    "mejora_mae_pct": -28.963569243419496
   },
   "perfiles": {
     "fabrica": {

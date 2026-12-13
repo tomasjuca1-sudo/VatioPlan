@@ -1,10 +1,10 @@
-### ⚡ Ahorro esperado: $41,440,023 COP (14.5%) en 3 días frente a operación actual
+### ⚡ Ahorro esperado: $45,917,885 COP (15.7%) en 3 días frente a operación actual
 
 **Cementos Argos, planta Rioclaro (caso de referencia)**. Horario recomendado de operación (primera ventana):
 - **Molino de crudo**: 00:00 a 19:00
 - **Molino de cemento 1**: 00:00 a 16:00
 - **Molino de cemento 2**: 00:00 a 16:00
-- **Molino de carbón**: 00:00 a 10:00, 21:00 a 00:00
+- **Molino de carbón**: 00:00 a 10:00, 16:00 a 19:00
 - **Trituradora de caliza**: 10:00 a 16:00
 
 **Evitar:** 17:00, 18:00, 19:00, 20:00 (hasta 1,477 COP/kWh). **Aprovechar:** 00:00, 01:00, 02:00, 09:00 (desde 528 COP/kWh).
