@@ -5,14 +5,14 @@
   "plan_de_referencia": "Operación actual",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-16 desde las 00:00",
     "2026-12-17 desde las 00:00",
-    "2026-12-18 desde las 00:00"
+    "2026-12-18 desde las 00:00",
+    "2026-12-19 desde las 00:00"
   ],
-  "costo_referencia_cop": 337439845,
-  "costo_vatioplan_cop": 299269838,
-  "ahorro_cop": 38170007,
-  "ahorro_pct": 11.3,
+  "costo_referencia_cop": 341637353,
+  "costo_vatioplan_cop": 306750328,
+  "ahorro_cop": 34887025,
+  "ahorro_pct": 10.2,
   "horario_recomendado_primera_ventana": {
     "Molino de crudo": "00:00 a 19:00",
     "Molino de cemento 1": "00:00 a 16:00",
