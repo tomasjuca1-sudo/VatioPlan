@@ -1,22 +1,22 @@
 {
   "fuente": "REAL",
-  "ultimo_dato": "2026-12-13 23:00",
+  "ultimo_dato": "2026-12-15 23:00",
   "fechas_planeadas": [
-    "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "metricas_modelo": {
-    "periodo_prueba": "2026-09-15 a 2026-12-13",
-    "horas_entrenamiento": 32304,
+    "periodo_prueba": "2026-09-17 a 2026-12-15",
+    "horas_entrenamiento": 32352,
     "horas_prueba": 2160,
-    "mae_modelo": 206.23077377898252,
-    "mae_base": 164.00069138888887,
-    "mape_modelo": 33.22972905194589,
-    "mape_base": 24.20175165164215,
-    "acierto_horas_baratas_modelo": 0.7541666666666667,
-    "acierto_horas_baratas_base": 0.7486111111111111,
-    "mejora_mae_pct": -25.749941681620726
+    "mae_modelo": 204.26376645397272,
+    "mae_base": 165.59509407407407,
+    "mape_modelo": 32.53315750798899,
+    "mape_base": 24.231077895794435,
+    "acierto_horas_baratas_modelo": 0.7597222222222222,
+    "acierto_horas_baratas_base": 0.7472222222222222,
+    "mejora_mae_pct": -23.35133935948692
   },
   "perfiles": {
     "fabrica": {
