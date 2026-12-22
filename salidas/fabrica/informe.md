@@ -1,4 +1,4 @@
-### ⚡ Ahorro esperado: $42,235,260 COP (12.7%) en 3 días frente a operación actual
+### ⚡ Ahorro esperado: $37,907,926 COP (11.4%) en 3 días frente a operación actual
 
 **Cementos Argos, planta Rioclaro (caso de referencia)**. Horario recomendado de operación (primera ventana):
 - **Molino de crudo**: 00:00 a 19:00
