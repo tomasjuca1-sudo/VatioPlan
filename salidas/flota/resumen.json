@@ -5,14 +5,14 @@
   "plan_de_referencia": "Carga inmediata",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-29 desde las 12:00",
     "2026-12-30 desde las 12:00",
-    "2026-12-31 desde las 12:00"
+    "2026-12-31 desde las 12:00",
+    "2027-01-01 desde las 12:00"
   ],
-  "costo_referencia_cop": 35764975,
-  "costo_vatioplan_cop": 28449357,
-  "ahorro_cop": 7315618,
-  "ahorro_pct": 20.5,
+  "costo_referencia_cop": 35747077,
+  "costo_vatioplan_cop": 29676165,
+  "ahorro_cop": 6070912,
+  "ahorro_pct": 17.0,
   "horario_recomendado_primera_ventana": {
     "Padrón, turno A": "00:00 a 04:00",
     "Padrón, turno B": "00:00 a 04:00",
@@ -31,13 +31,13 @@
     "09:00",
     "10:00"
   ],
-  "precio_max": 1329,
-  "precio_min": 663,
-  "precio_promedio": 920,
+  "precio_max": 1323,
+  "precio_min": 662,
+  "precio_promedio": 923,
   "mae_modelo": 195,
   "acierto_horas_baratas": 0.77,
-  "ahorro_real_backtest_pct": 26.2,
-  "ahorro_maximo_backtest_pct": 26.7,
+  "ahorro_real_backtest_pct": 26.0,
+  "ahorro_maximo_backtest_pct": 26.4,
   "dias_backtest": 89,
   "exposicion_bolsa": 0.5,
   "limite_potencia_kw": 8400,
@@ -46,38 +46,38 @@
   "comparacion_modelos": [
     {
       "Candidato": "Promedio 4 semanas",
-      "MAE (COP/kWh)": 195.5,
+      "MAE (COP/kWh)": 195.3,
       "MAPE (%)": 29.8,
-      "Horas baratas acertadas (%)": 76.7,
-      "Ahorro real en backtest (%)": 26.2
+      "Horas baratas acertadas (%)": 76.9,
+      "Ahorro real en backtest (%)": 26.0
     },
     {
       "Candidato": "GB sobre promedio 4 semanas (modelo principal)",
-      "MAE (COP/kWh)": 195.3,
+      "MAE (COP/kWh)": 194.9,
       "MAPE (%)": 29.8,
-      "Horas baratas acertadas (%)": 76.5,
-      "Ahorro real en backtest (%)": 26.2
+      "Horas baratas acertadas (%)": 77.1,
+      "Ahorro real en backtest (%)": 26.0
     },
     {
       "Candidato": "Ingenuo (hace 7 días)",
-      "MAE (COP/kWh)": 172.3,
+      "MAE (COP/kWh)": 172.5,
       "MAPE (%)": 24.7,
       "Horas baratas acertadas (%)": 74.4,
-      "Ahorro real en backtest (%)": 24.8
+      "Ahorro real en backtest (%)": 24.5
     },
     {
       "Candidato": "GB precio absoluto, todas las variables (versión original)",
-      "MAE (COP/kWh)": 198.9,
-      "MAPE (%)": 32.5,
-      "Horas baratas acertadas (%)": 68.1,
-      "Ahorro real en backtest (%)": 23.0
+      "MAE (COP/kWh)": 203.5,
+      "MAPE (%)": 33.6,
+      "Horas baratas acertadas (%)": 66.0,
+      "Ahorro real en backtest (%)": 23.3
     },
     {
       "Candidato": "GB sobre ingenuo con rezagos (versión anterior)",
-      "MAE (COP/kWh)": 189.0,
-      "MAPE (%)": 29.5,
-      "Horas baratas acertadas (%)": 65.6,
-      "Ahorro real en backtest (%)": 23.0
+      "MAE (COP/kWh)": 191.7,
+      "MAPE (%)": 30.6,
+      "Horas baratas acertadas (%)": 62.9,
+      "Ahorro real en backtest (%)": 22.8
     }
   ],
   "proveedor_ia": "plantilla (sin API key)"
