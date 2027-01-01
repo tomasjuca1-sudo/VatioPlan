@@ -5,14 +5,14 @@
   "plan_de_referencia": "Carga inmediata",
   "ventanas_planeadas": 3,
   "fechas": [
-    "2026-12-31 desde las 12:00",
     "2027-01-01 desde las 12:00",
-    "2027-01-02 desde las 12:00"
+    "2027-01-02 desde las 12:00",
+    "2027-01-03 desde las 12:00"
   ],
-  "costo_referencia_cop": 34751011,
-  "costo_vatioplan_cop": 29839559,
-  "ahorro_cop": 4911452,
-  "ahorro_pct": 14.1,
+  "costo_referencia_cop": 34101537,
+  "costo_vatioplan_cop": 28744980,
+  "ahorro_cop": 5356556,
+  "ahorro_pct": 15.7,
   "horario_recomendado_primera_ventana": {
     "Padrón, turno A": "00:00 a 04:00",
     "Padrón, turno B": "00:00 a 04:00",
